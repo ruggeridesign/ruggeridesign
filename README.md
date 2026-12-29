@@ -1,13 +1,15 @@
 ### Diseño productos digitales claros para las personas y útiles para el negocio
 
-Trabajo en diseño desde 2018 y mi formación es la ingeniería industrial. Por eso, antes de diseñar una pantalla estudio el problema completo: qué necesita quien la va a usar, qué busca la empresa y qué puede construir el equipo técnico. Así los errores aparecen temprano, cuando corregirlos cuesta poco.
+Trabajo en diseño desde 2018 y me formé como ingeniero industrial. Por eso, antes de diseñar una pantalla estudio el problema completo: qué necesita quien la va a usar, qué busca la empresa y qué puede construir el equipo técnico. Así los errores aparecen temprano, cuando corregirlos cuesta poco.
 
 **Qué aporto a un equipo**
 
 - **Claridad:** convierto procesos complejos en herramientas fáciles de entender y usar.
-- **Decisiones con fundamento:** investigo a los usuarios y pruebo las ideas antes de invertir en desarrollo.
+- **Decisiones con fundamento:** investigo a los usuarios para entender qué necesitan de verdad.
+- **Prototipos:** creo versiones de prueba que se pueden usar y evaluar antes de invertir en desarrollo.
+- **Interfaces con IA:** diseño pantallas que se construyen en el momento, según lo que cada persona necesita (Generative UI).
 - **Coordinación:** ayudo a que negocio, diseño y tecnología trabajen sobre el mismo objetivo.
-- **Velocidad:** uso inteligencia artificial para investigar, probar ideas y construir productos funcionales en menos tiempo.
+- **Velocidad:** uso inteligencia artificial para investigar y construir productos funcionales en menos tiempo.
 
 [LinkedIn](https://www.linkedin.com/in/ruggeridesign) · [okey.design](https://www.okey.design) · [Instagram](https://www.instagram.com/okey.design.io/)
 
